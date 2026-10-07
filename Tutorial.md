@@ -4,7 +4,7 @@
 
 Item Control is built around highly visual in-game management. Few item-management mods combine this breadth of controls in one place: item bans and unification, per-item property editing, dropped-item protection, cleanup with recoverable trash history, and creative-tab curation. Dedicated editors make these rules practical to browse and maintain without treating manual file editing as the main workflow.
 
-This local Wiki draft is pending publication. Choose a topic below; each topic has a separate Chinese page linked at the top.
+Choose a topic below; each topic has a separate Chinese page linked at the top.
 
 - [Installation and access](Installation)
 - [Item bans, merging, and tags](Bans-Merging-and-Tags)

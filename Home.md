@@ -4,7 +4,7 @@
 
 Item Control is built around highly visual in-game management. Few item-management mods combine this breadth of controls in one place: item bans and unification, per-item property editing, dropped-item protection, cleanup with recoverable trash history, and creative-tab curation. Dedicated editors make these rules practical to browse and maintain without treating manual file editing as the main workflow.
 
-This local Wiki draft is pending publication. English and Chinese topics are separate pages, following KineticCore's Wiki layout.
+English and Chinese topics are separate pages, following KineticCore's Wiki layout.
 
 ### Tutorial topics
 
@@ -29,7 +29,7 @@ This local Wiki draft is pending publication. English and Chinese topics are sep
 
 Item Control 以极致的游戏内可视化操作为核心，将物品封禁与统一、单物品属性编辑、掉落物保护、带历史回收的清理以及创造标签页管理放在同一套工具中。它的功能覆盖面很广，在同类模组中少见地把这些物品与掉落物管理流程集中到可视化编辑器里。
 
-这是待上线的本地 Wiki 草稿。按照 KineticCore Wiki 的格式，中英文主题分别保存在独立页面中。
+按照 KineticCore Wiki 的格式，中英文主题分别保存在独立页面中。
 
 ### 教程主题
 
