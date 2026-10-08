@@ -4,6 +4,8 @@
 
 The item module contains separate visual editors for banned items, merged items, item tags, and protection rules.
 
+Item previews use the shared checkerboard slot background, with complete icons and at least two pixels between slots. Dense grids show fewer rows or columns inside the existing panels. The merge rule list keeps full-size icons, and long names scroll within their own text column.
+
 | Rule input | Meaning | Example |
 | --- | --- | --- |
 | Item ID | Match one registered item | `minecraft:rotten_flesh` |

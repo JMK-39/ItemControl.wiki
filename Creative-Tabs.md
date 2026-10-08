@@ -2,7 +2,9 @@
 
 # Creative tabs
 
-Hide entire tabs or selected contents, restore hidden entries, and add custom items to a tab. Rules support individual stacks with version-appropriate item data, item tags, and mod namespaces.
+Hide entire tabs or selected contents, restore hidden entries, and add custom items to a tab. Vanilla item lists load when the editor opens, including before the first visit to the creative inventory. Rules support individual stacks with version-appropriate item data, item tags, and mod namespaces.
+
+Tabs, item lists and dragged previews use the shared item-slot background. Slots keep two-pixel gaps; clicking a gap does not select either neighbour. The editor keeps its existing panels and fixed-width action buttons across supported Minecraft versions.
 
 - Select a tab to browse its items; right-click tabs or items to hide them.
 - Restore entries from the hidden-items side; Ctrl-drag also moves entries between sides.
