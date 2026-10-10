@@ -17,3 +17,7 @@ Choose a topic below; each topic has a separate Chinese page linked at the top.
 - [Version-specific item data](Item-Data-Syntax)
 
 [Wiki home](Home) · [Project repository](https://github.com/JMK-39/ItemControl)
+
+Editor Back controls use the upper left whenever the header has room. Item property and cleaner rule editors retain their inventory-style content and use the lower left when necessary.
+
+Return controls use white text. Protection and merge lists reserve horizontal space for another complete column of items at the original icon size; their vertical layout stays the same.
