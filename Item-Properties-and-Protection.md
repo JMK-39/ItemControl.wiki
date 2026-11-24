@@ -16,7 +16,7 @@ The **Item and Accessory Properties** is the main visual workspace for changing 
 
 Attack damage accepts **-1** for effectively unlimited damage; maximum durability accepts **-1** to make the item unbreakable. A non-consumable food still grants its normal effects. Block hardness and explosion resistance are block-wide settings: changing one item changes every placed instance of its block.
 
-Property rules are saved as plain entries in `config/kineticcore/itemcontrol/item_properties.json`. Save applies the rules and refreshes held and equipped attributes, including currently worn accessories. Reset/delete changes apply when saved. On **26.1.2 only**, food components, eating time and enchantability are initialized at startup and require a game restart. Input changes remain drafts until you save.
+Property rules are saved as plain entries in `config/kineticcore/itemcontrol/item_properties.json`. Save applies the rules and refreshes held and equipped attributes, including currently worn accessories. Reset/delete changes apply when saved. On **26.1.2 only**, enchantability requires a game restart; food and eating-time changes apply on save. Input changes remain drafts until you save.
 
 Saving one item preserves unrelated legacy rules, including invalid accessory or food fields retained for later repair. New or changed registered-item rules still require valid fields, numeric bounds and unique canonical item IDs. Repairing or deleting an old invalid row is supported; a rejected edit leaves the saved document and active rules unchanged. Unknown or currently uninstalled item rows remain available for later repair.
 
