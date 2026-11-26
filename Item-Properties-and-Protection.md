@@ -4,11 +4,15 @@
 
 The **Item and Accessory Properties** is the main visual workspace for changing item behavior. Its category selector filters the left-hand list to relevant items, and the property panel shows the selected item's original values. Unchanged values appear gray; edited values appear green. The Drop Protection category can also target all registered items, item tags, mod namespaces, and item-data variants (NBT on Forge, components on NeoForge).
 
-**In-game demo**
+### Give an iron helmet 10 armor
 
-Find an item in the grid, or choose which fields to change in bulk. Review the original value and the draft together before saving. The example shows a brick with a draft armor value of 8.
+Select the helmet to see its original armor value of 2. Add a rule, set armor to 10 and save. The inventory tooltip shows +10 armor, and equipping that same helmet adds 10 armor to the player.
 
-![Captured item property editor views showing an original value and an unsaved draft](https://raw.githubusercontent.com/wiki/JMK-39/ItemControl/media/showcase-20261126/en/item-drafts.gif)
+![Continuous gameplay showing the iron helmet armor rule, Save, the inventory tooltip, and equipping the helmet](https://raw.githubusercontent.com/wiki/JMK-39/ItemControl/media/tutorials-20261126/en.gif)
+
+#### Narrated walkthrough
+
+https://github.com/user-attachments/assets/3e8cb385-561d-438a-a452-3680d1f04700
 
 | Category | Available controls |
 | --- | --- |
