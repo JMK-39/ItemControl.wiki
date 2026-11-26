@@ -21,6 +21,8 @@ Forge NBT matching checks the specified data rather than requiring the entire st
 - **Item tags:** add tags manually, or select a target and copy tags from a source item. Duplicate tags are removed automatically.
 - The tag editor distinguishes native tags, tags inherited through merging, and manual tags. Only manual tags can be removed there; change the merge rule to remove inherited tags.
 
+Old saves can contain `itemcontrol:void_placeholder`, an internal marker with a barrier icon. On the server, this marker becomes an empty stack when read, is cleared from old chest slots when opened, and is filtered out of generated loot. This cleanup also runs with an empty ban list. Ordinary `minecraft:barrier` items follow the configured item rules.
+
 Example workflow: choose the ingot your pack should keep, add the other ingots as merge sources, save, then inspect recipes and newly obtained stacks. Creative-tab hiding is a separate presentation setting; it does not itself impose an item ban.
 
 The merge page keeps two pixels above and below complete item rows. Empty padding cannot select an item.
