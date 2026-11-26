@@ -1,0 +1,19 @@
+1
+00:00:00,321 --> 00:00:05,701
+Open the settings hub and select ItemControl. Then open item attributes.
+
+2
+00:00:12,414 --> 00:00:16,574
+Select an iron helmet. It starts with two points of armor.
+
+3
+00:00:17,493 --> 00:00:21,093
+Set the armor to ten and save the rule.
+
+4
+00:00:22,517 --> 00:00:25,697
+In the inventory, the helmet now shows ten armor.
+
+5
+00:00:26,298 --> 00:00:30,478
+Equip it and verify that it adds all ten points.

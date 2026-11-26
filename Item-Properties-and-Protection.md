@@ -6,13 +6,11 @@ The **Item and Accessory Properties** is the main visual workspace for changing 
 
 ### Give an iron helmet 10 armor
 
-Select the helmet to see its original armor value of 2. Add a rule, set armor to 10 and save. The inventory tooltip shows +10 armor, and equipping that same helmet adds 10 armor to the player.
+Select the iron helmet, change its armor from 2 to 10, and save. Its inventory tooltip now shows +10 armor. Equipping it in the recorded modpack raised the player’s total armor from 6 to 16.
 
-![Continuous gameplay showing the iron helmet armor rule, Save, the inventory tooltip, and equipping the helmet](https://raw.githubusercontent.com/wiki/JMK-39/ItemControl/media/tutorials-20261126/en.gif)
+![Continuous gameplay showing the iron helmet armor rule, Save, the inventory tooltip, and equipping the helmet](https://raw.githubusercontent.com/wiki/JMK-39/ItemControl/media/bilingual-editors/ItemControl/en.gif)
 
-#### Narrated walkthrough
-
-https://github.com/user-attachments/assets/3e8cb385-561d-438a-a452-3680d1f04700
+[Watch with English narration](https://raw.githubusercontent.com/wiki/JMK-39/ItemControl/media/bilingual-editors/ItemControl/en.mp4) · [Download English subtitles](https://raw.githubusercontent.com/wiki/JMK-39/ItemControl/media/bilingual-editors/ItemControl/en.srt)
 
 | Category | Available controls |
 | --- | --- |
