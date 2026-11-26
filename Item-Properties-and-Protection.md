@@ -4,6 +4,12 @@
 
 The **Item and Accessory Properties** is the main visual workspace for changing item behavior. Its category selector filters the left-hand list to relevant items, and the property panel shows the selected item's original values. Unchanged values appear gray; edited values appear green. The Drop Protection category can also target all registered items, item tags, mod namespaces, and item-data variants (NBT on Forge, components on NeoForge).
 
+**In-game demo**
+
+Find an item in the grid, or choose which fields to change in bulk. Review the original value and the draft together before saving. The example shows a brick with a draft armor value of 8.
+
+![Captured item property editor views showing an original value and an unsaved draft](https://raw.githubusercontent.com/wiki/JMK-39/ItemControl/media/showcase-20261126/en/item-drafts.gif)
+
 | Category | Available controls |
 | --- | --- |
 | Combat | Attack damage and speed, armor, toughness, knockback resistance, and durability |
